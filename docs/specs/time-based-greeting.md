@@ -58,13 +58,13 @@ Presents a single-page app where the user types their name into an input box. On
 
 ## Acceptance Criteria
 
-- [ ] Visiting `index.html` in a browser shows a text input and no greeting message initially.
-- [ ] Typing "Alice" into `#name-input` causes `#greeting-output` to display a non-empty string containing "Alice".
-- [ ] The greeting shown between 05:00 and 11:59 starts with "Good morning".
-- [ ] The greeting shown between 12:00 and 17:59 starts with "Good afternoon".
-- [ ] The greeting shown between 18:00 and 04:59 starts with "Good evening".
-- [ ] Clearing the input (backspacing to empty) causes `#greeting-output` to become empty.
-- [ ] `getGreeting("Alice", 9)` returns `"Good morning, Alice!"` when called in the browser console (or a test runner).
-- [ ] `getGreeting("Bob", 14)` returns `"Good afternoon, Bob!"`.
-- [ ] `getGreeting("Carol", 20)` returns `"Good evening, Carol!"`.
-- [ ] `make check` exits with status 0 after the feature is implemented.
+- [x] Visiting `index.html` in a browser shows a text input and no greeting message initially.
+- [x] Typing "Alice" into `#name-input` causes `#greeting-output` to display a non-empty string containing "Alice".
+- [x] The greeting shown between 05:00 and 11:59 starts with "Good morning".
+- [x] The greeting shown between 12:00 and 17:59 starts with "Good afternoon".
+- [x] The greeting shown between 18:00 and 04:59 starts with "Good evening".
+- [x] Clearing the input (backspacing to empty) causes `#greeting-output` to become empty.
+- [x] `getGreeting("Alice", 9)` returns `"Good morning, Alice!"` when called in the browser console (or a test runner).
+- [x] `getGreeting("Bob", 14)` returns `"Good afternoon, Bob!"`.
+- [x] `getGreeting("Carol", 20)` returns `"Good evening, Carol!"`.
+- [x] `make check` exits with status 0 after the feature is implemented.
