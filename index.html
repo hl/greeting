@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting</title>
+  </head>
+  <body>
+    <main>
+      <h1>Greeting</h1>
+      <form id="greeting-form">
+        <label for="name-input">Your name</label>
+        <input
+          id="name-input"
+          type="text"
+          autocomplete="given-name"
+          placeholder="Enter your name"
+          aria-label="Your name"
+        >
+      </form>
+      <p id="greeting-output" role="status" aria-live="polite" hidden></p>
+    </main>
+    <script type="module">import "./src/main.js";</script>
+  </body>
+</html>
