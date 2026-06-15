@@ -1,0 +1,51 @@
+# Full development workflow for the greeting HTML+JS project.
+#
+# Usage:
+#   1. Write REQUIREMENTS.md describing the feature.
+#   2. brr workflow validate ship
+#   3. brr workflow run ship --notify
+#
+# Pipeline: spec -> plan -> build -> check -> verify -> review
+# If verify or review creates .brr-cycle, the loop returns to `build`
+# (up to cycle.max times) so new findings get implemented.
+
+version: 2
+description: "requirements -> verified, reviewed HTML+JS code"
+
+defaults:
+  profile: claude
+  max: 3
+
+cycle:
+  target: build
+  max: 3
+
+stages:
+  - id: spec
+    type: agent
+    prompt: spec
+    max: 3
+
+  - id: plan
+    type: agent
+    prompt: plan
+    max: 5
+
+  - id: build
+    type: agent
+    prompt: build
+    max: 100
+
+  - id: check
+    type: command
+    command: ["make", "check"]
+
+  - id: verify
+    type: agent
+    prompt: verify
+    max: 3
+
+  - id: review
+    type: agent
+    prompt: review
+    max: 1

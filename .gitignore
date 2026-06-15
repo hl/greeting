@@ -1,0 +1,7 @@
+# brr
+.brr-complete
+.brr-failed
+.brr-needs-approval
+.brr-cycle
+.brr.lock
+.brr/state/

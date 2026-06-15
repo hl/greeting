@@ -1,0 +1,1 @@
+a single page that features an input box where the user can type in their name, once that have done so, and depending on the time of day, they will be presented by a greeting appropriate for that time of day
